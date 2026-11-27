@@ -5,3 +5,9 @@ venv312/
 __pycache__/
 *.pyc
 .env
+
+.venv
+.venv312
+venv
+__pycache__
+*.pyc
